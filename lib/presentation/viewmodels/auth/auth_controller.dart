@@ -20,11 +20,11 @@ class AuthController extends GetxController {
   var token = Rxn<TokenResponse>();
   var user = Rxn<UserResponse>();
 
-  Future<void> login(String email, String password) async {
+  Future<void> login(String name, String password) async {
     isLoading.value = true;
     loginError.value = '';
     final result = await _repo.login(
-      LoginRequest(email: email, password: password),
+      LoginRequest(name: name, password: password),
     );
     if (result != null) {
       token.value = result;
@@ -54,6 +54,7 @@ class AuthController extends GetxController {
       ),
     );
 
+
     if (signupResult != null) {
       user.value = signupResult;
       if (profileImageUpload != null && profileImageId == null) {
@@ -67,7 +68,7 @@ class AuthController extends GetxController {
       }
     } else {
       final loginResult = await _repo.login(
-        LoginRequest(email: email, password: password),
+        LoginRequest(name: name, password: password),
       );
       if (loginResult != null) {
         token.value = loginResult;

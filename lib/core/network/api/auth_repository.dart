@@ -59,4 +59,18 @@ class AuthRepository {
   }
 
   bool get isLoggedIn => TokenStorage.accessToken != null;
+
+  Future<UserResponse?> getUserById(int userId) async {
+    final accessToken = TokenStorage.accessToken;
+    if (accessToken == null) return null;
+    try {
+      final res = await _api.getUserById(userId, accessToken);
+      if (res.success && res.data != null) {
+        return res.data;
+      }
+    } catch (e) {
+      print('AuthRepository.getUserById exception: $e');
+    }
+    return null;
+  }
 }

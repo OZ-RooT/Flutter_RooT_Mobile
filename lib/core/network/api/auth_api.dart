@@ -15,6 +15,7 @@ class AuthApi {
       headers: {'Content-Type': 'application/json'},
       body: jsonEncode(request.toJson()),
     );
+    print('AuthApi.login response: ${response.body}');
     return ApiResponseToken.fromJson(jsonDecode(response.body));
   }
 
@@ -55,5 +56,16 @@ class AuthApi {
       print('AuthApi.updateUser exception: $e');
       rethrow;
     }
+  }
+
+  Future<ApiResponseUser> getUserById(int userId, String accessToken) async {
+    final response = await http.get(
+      Uri.parse('$_baseUrl/api/v1/users/$userId'),
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': 'Bearer $accessToken',
+      },
+    );
+    return ApiResponseUser.fromJson(jsonDecode(response.body));
   }
 }
