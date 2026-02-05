@@ -1,0 +1,20 @@
+<svg width="27" height="43" viewBox="0 0 27 43" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3075_7956)">
+<g filter="url(#filter0_f_3075_7956)">
+<ellipse cx="13.5" cy="39.5" rx="4.5" ry="2.5" fill="black" fill-opacity="0.12"/>
+</g>
+<path d="M6.5 6L13.5 4L20 5.5L24.5 11.5V19L13 37L2.5 19.5L2 12.5L6.5 6Z" fill="#7FFB5E" stroke="black"/>
+<path d="M4.45 20.94L13.4583 35.7558L22.4667 20.94C23.4442 19.2917 24 17.4708 24 15.4583C24 12.6625 22.8894 9.9812 20.9124 8.00425C18.9355 6.0273 16.2542 4.91667 13.4583 4.91667C10.6625 4.91667 7.9812 6.0273 6.00425 8.00425C4.0273 9.9812 2.91667 12.6625 2.91667 15.4583C2.91667 17.4708 3.4725 19.2917 4.45 20.94ZM24.0958 21.9367L13.4583 39.4167L2.82083 21.9367C1.67083 20.0392 1 17.835 1 15.4583C1 12.1542 2.31257 8.98535 4.64896 6.64896C6.98535 4.31257 10.1542 3 13.4583 3C16.7625 3 19.9313 4.31257 22.2677 6.64896C24.6041 8.98535 25.9167 12.1542 25.9167 15.4583C25.9167 17.835 25.2458 20.0392 24.0958 21.9367Z" fill="black"/>
+<circle cx="13.5" cy="16.5" r="3.5" fill="#4C9738"/>
+</g>
+<defs>
+<filter id="filter0_f_3075_7956" x="7" y="35" width="13" height="9" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="1" result="effect1_foregroundBlur_3075_7956"/>
+</filter>
+<clipPath id="clip0_3075_7956">
+<rect width="27" height="43" fill="white"/>
+</clipPath>
+</defs>
+</svg>
