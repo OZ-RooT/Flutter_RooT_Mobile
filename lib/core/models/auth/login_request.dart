@@ -1,11 +1,8 @@
 class LoginRequest {
-  final String email;
+  final String name;
   final String password;
 
-  LoginRequest({required this.email, required this.password});
+  LoginRequest({required this.name, required this.password});
 
-  Map<String, dynamic> toJson() => {
-        'email': email,
-        'password': password,
-      };
+  Map<String, dynamic> toJson() => {'name': name, 'password': password};
 }

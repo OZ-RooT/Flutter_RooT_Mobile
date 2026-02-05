@@ -14,11 +14,21 @@ class ApiResponseUser {
   });
 
   factory ApiResponseUser.fromJson(Map<String, dynamic> json) {
+    String? message;
+    final msg = json['message'];
+    if (msg != null) {
+      if (msg is List) {
+        message = msg.map((e) => e?.toString()).whereType<String>().join(', ');
+      } else {
+        message = msg.toString();
+      }
+    }
+
     return ApiResponseUser(
       success: json['success'] ?? false,
       data: json['data'] != null ? UserResponse.fromJson(json['data']) : null,
-      message: json['message'],
-      errorCode: json['errorCode'],
+      message: message,
+      errorCode: json['errorCode']?.toString(),
     );
   }
 }
